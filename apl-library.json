@@ -1,20 +1,20 @@
 {
-  "name": "pygraphviz",
-  "package": "pygraphviz",
-  "version": "1.0.0",
-  "title": "مكتبة pygraphviz — مكتبة pygraphviz للغة APL للغة APL",
-  "description": "مكتبة pygraphviz للغة APL. كلمات عربية للغة APL تلف حزمة pygraphviz.",
-  "entry": "pygraphviz_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pygraphviz"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pygraphviz"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pygraphviz"
+ "name": "pygraphviz",
+ "package": "pygraphviz",
+ "version": "1.0.0",
+ "title": "مكتبة pygraphviz للغة APL",
+ "description": "مكتبة pygraphviz للغة APL. كلمات عربية للغة APL تلف حزمة pygraphviz.",
+ "entry": "pygraphviz_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pygraphviz"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pygraphviz"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pygraphviz"
 }
