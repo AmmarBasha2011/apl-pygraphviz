@@ -3,7 +3,7 @@
  "package": "pygraphviz",
  "version": "1.0.0",
  "title": "مكتبة pygraphviz للغة APL",
- "description": "مكتبة pygraphviz للغة APL. كلمات عربية للغة APL تلف حزمة pygraphviz.",
+ "description": "رسم الشبكات والرسوم البيانية بأسماء عربية: العُقد والحواف والتخطيط.",
  "entry": "pygraphviz_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
